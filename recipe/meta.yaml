@@ -3,7 +3,7 @@
 
 package:
   name: r-calf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2216f26b3262ab128f900d7834963da2635e9bb89d878631e3d3ec0737e795f6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
